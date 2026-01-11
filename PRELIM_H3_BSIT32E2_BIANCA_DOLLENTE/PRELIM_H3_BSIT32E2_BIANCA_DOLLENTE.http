@@ -1,0 +1,6 @@
+@PRELIM_H3_BSIT32E2_BIANCA_DOLLENTE_HostAddress = http://localhost:5067
+
+GET {{PRELIM_H3_BSIT32E2_BIANCA_DOLLENTE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
